@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.navbar-link {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.mgi {
+    padding: 10px;
+    border-radius: 250px;
+    width: 150px;
+}
+
+.hero {
+    height: 450px;
+    width: auto;
+    background-image: url("/images/nature1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #e66916;
+    text-align: center;
+    padding-top: 100px;
+    text-transform: capitalize;
+    font-size: larger;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section-lead {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.hero-title {
+    font-size: 55px;
+    color: rgb(226, 115, 18);
+}
+
+.hero-lead {
+    font-size: 25px;
+    color: rgb(226, 115, 18);
+}
+
+.hero-btn {
+    background: #d3d9d9;
+    color: #000000;
+    padding: 8px;
+    display: inline-block;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+.hero-btn:hover {
+    background:rgb(50, 120, 225);
+    color:#ffffff;
+}
+
+.about {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+    margin-bottom: 40px;
+}
+
+.about-text {
+    line-height: 1.8em;
+}
+.about-images{
+    margin: auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    
+} 
+.value {
+    background-color: #dcffa0;
+    padding: 35px;
+}
+
+.value-flex {
+    display:flex;
+    text-align: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+.circle {
+    border-radius: 100px;
+    width: 100px;
+    /* Set a fixed width */
+    height: 100px;
+    /* Set equal height */
+    border-radius: 50%;
+}
+
+.destination {
+    padding: 35px;
+}
+
+.destination-grid {
+    margin:auto;
+    width:100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.grid-item img {
+    width: 100%;
+    border: 5px solid #d3d9d9;
+    border-radius: 25px;
+    margin:auto;
+}
+.grid-item:hover img{
+    transform: scale(1.1);
+    margin-bottom:20px;
+    transition:0.3s ease;
+}
+.imgs {
+    width: 450px;
+    height: 400px;
+    margin: 10px;
+}
+.contact {
+    background: #c0d6ff;
+    padding: 35px;
+}
+.contact-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 650px;
+    max-width: 100%;
+    margin: auto;
+}
+label {
+    display: block;
+}
+input,
+textarea {
+    width: 100%;
+    font-size: 15px;
+    padding: 5px;
+    margin-bottom: 10px;
+    font-family:inherit;
+}
+
+.btn-primary {
+    background-color: blue;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    display: inline-block;
+    padding: 10px;
+}
+
+.text-center {
+    text-align: center;
+    align-items: center;
+}
+
+footer {
+    background: #000000;
+    padding: 30px;
+    color: #ffffff;
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+}
+
+@media screen and (max-width:700px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+    .value-flex{
+        flex-direction: column;
+    }
+    .destination-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media screen and (max-width:510px){
+    .navbar{
+        padding-bottom:20px;
+    }
+    .navbar img{
+        margin:auto;
+    }
+    .navbar-link{
+        margin:auto;
+    }
+    .hero-title{
+        font-size:45px;
+    }
+    .hero-lead{
+        font-size:20px;
+    }
+    
+}
